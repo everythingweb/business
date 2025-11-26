@@ -1,6 +1,6 @@
 # Modern Business Landing Page
 
-![modern-business-landing-page](/src/assets/react-busines-landing-page.png)
+![new-business-image-description](/src/assets/react-busines-landing-page.jpg)
 
 A sleek and responsive landing page built with React, Tailwind CSS, and Framer Motion animations.
 
@@ -34,9 +34,9 @@ A sleek and responsive landing page built with React, Tailwind CSS, and Framer M
 ### Installation
 1. Clone the repository
 ```bash
-git clone https://github.com/mdalmamunit427/modern-business-landing-page-react-tailwindcss
+git clone https://github.com/everythingweb/business
 
-cd modern-business-landing-page-react-tailwindcss
+cd business
 ```
 
 
